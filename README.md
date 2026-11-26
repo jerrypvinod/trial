@@ -11,3 +11,4 @@ I am learning:
 - AI Development
 
 My goal is to become a skilled software developer.
+now im learning branching in github
